@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Colony Counter Web</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Colony Counter — Web</h2>
+
+    <div class="left">
+      <div>
+        <input type="file" id="imgFile" accept="image/*">
+        <button id="btnUpload">Upload</button>
+      </div>
+      <canvas id="canvas" width="512" height="512"></canvas>
+      <div class="controls">
+        <label>R min <input type="number" id="rmin" value="5"></label>
+        <label>R max <input type="number" id="rmax" value="40"></label>
+        <label>Sensitivity <input type="range" id="sens" min="0.1" max="0.99" step="0.01" value="0.95"></label>
+        <span id="sensVal">0.95</span>
+        <label>Polarity
+          <select id="polarity"><option>bright</option><option>dark</option></select>
+        </label>
+        <label>Mode
+          <select id="mode"><option>Hough</option><option>Watershed</option></select>
+        </label>
+        <div class="btn-row">
+          <button id="btnCount">Count</button>
+          <button id="btnSaveOverlay">Download Overlay</button>
+          <button id="btnExportCSV">Download CSV</button>
+          <button id="btnClearROI">Clear ROI</button>
+        </div>
+        <div>Detected: <span id="detectedCount">0</span></div>
+      </div>
+    </div>
+
+    <div class="right">
+      <h4>Processed</h4>
+      <img id="procImg" src="" alt="processed" />
+      <h4>Overlay</h4>
+      <img id="overlayImg" src="" alt="overlay" />
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

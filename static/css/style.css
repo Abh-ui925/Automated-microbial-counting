@@ -1,0 +1,11 @@
+
+body { font-family: Arial, sans-serif; margin: 20px; }
+.container { display:flex; gap:20px; }
+.left { width: 640px; }
+.right { width: 420px; }
+canvas { border: 1px solid #ccc; display:block; margin-top: 10px; background:#000; }
+img { max-width: 100%; border:1px solid #ccc; margin-bottom: 10px; }
+.controls { margin-top: 10px; }
+.controls label { display:inline-block; margin-right:10px; }
+.btn-row { margin-top:8px; }
+.btn-row button { margin-right:6px; }

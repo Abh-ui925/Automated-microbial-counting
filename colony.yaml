@@ -1,0 +1,6 @@
+path: yolo_dataset
+train: images/train
+val: images/train   # using same since you have 1 image
+
+names:
+  0: colony
